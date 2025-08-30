@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi niña</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <h1 class="title">Para Ti, Mi churquita hermosa</h1>
+        
+        <div class="flower-container" id="flowerContainer">
+            <div class="flower-aura"></div>
+            
+            <div class="flower-center">
+                <div class="pistil">
+                    <div class="stamen" style="transform: rotate(0deg);"></div>
+                    <div class="stamen" style="transform: rotate(60deg);"></div>
+                    <div class="stamen" style="transform: rotate(120deg);"></div>
+                    <div class="stamen" style="transform: rotate(180deg);"></div>
+                    <div class="stamen" style="transform: rotate(240deg);"></div>
+                    <div class="stamen" style="transform: rotate(300deg);"></div>
+                </div>
+            </div>
+            
+            <!-- Los pétalos se generarán dinámicamente -->
+            
+            <div class="stem">
+                <div class="leaf left"></div>
+                <div class="leaf right"></div>
+                <div class="leaf left2"></div>
+                <div class="leaf right2"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="message-display" id="messageDisplay">
+        <div class="message-text" id="messageText"></div>
+        <button class="close-message" onclick="closeMessage()">Cerrar</button>
+    </div>
+
+    <div class="regeneration-message" id="regenerationMessage">
+        ¡La flor ha florecido de nuevo para ti! 🌸
+    </div>
+
+    <div class="hearts" id="hearts"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
